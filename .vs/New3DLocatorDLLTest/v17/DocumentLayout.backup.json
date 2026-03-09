@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\InjCode\\New3DLocatorDLLTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|c:\\injcode\\new3dlocatordlltest\\assets\\scripts\\orionwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\orionwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|c:\\injcode\\new3dlocatordlltest\\assets\\scripts\\cottonswabbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cottonswabbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|C:\\InjCode\\New3DLocatorDLLTest\\assets\\scripts\\cottonswabcalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cottonswabcalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrionWrapper.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\OrionWrapper.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\OrionWrapper.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\OrionWrapper.cs",
+              "RelativeToolTip": "Assets\\Scripts\\OrionWrapper.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA4wBsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:14:57.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CottonSwabBridge.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\CottonSwabBridge.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CottonSwabBridge.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\CottonSwabBridge.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CottonSwabBridge.cs",
+              "ViewState": "AgIAAIkBAAAAAAAAAAAEwJ8BAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:44:10.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CottonSwabCalibrator.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\CottonSwabCalibrator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CottonSwabCalibrator.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\CottonSwabCalibrator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CottonSwabCalibrator.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAEwCUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T10:00:33.26Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

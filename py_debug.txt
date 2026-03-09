@@ -1,0 +1,732 @@
+[16:41:10] --- BACKEND STARTING ---
+[16:41:10] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[16:57:48] --- BACKEND STARTING ---
+[16:57:49] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[16:58:49] --- BACKEND STARTING ---
+[16:58:49] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:15:33] --- BACKEND STARTING ---
+[17:15:33] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:23:44] --- BACKEND STARTING ---
+[17:23:44] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:27:06] --- BACKEND STARTING ---
+[17:27:06] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:32:00] --- BACKEND STARTING ---
+[17:32:00] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:49:01] --- BACKEND STARTING ---
+[17:49:01] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:49:23] --- BACKEND STARTING ---
+[17:49:23] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:49:40] --- BACKEND STARTING ---
+[17:49:40] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:51:39] --- BACKEND STARTING ---
+[17:51:39] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[17:55:11] --- BACKEND STARTING ---
+[17:55:12] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:02:13] --- BACKEND STARTING ---
+[18:02:13] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:02:13] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:09:04] --- BACKEND STARTING ---
+[18:09:04] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:09:05] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:09:40] --- BACKEND STARTING ---
+[18:09:40] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:09:40] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:14:57] --- BACKEND STARTING ---
+[18:14:57] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:14:57] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:21:16] --- BACKEND STARTING ---
+[18:21:16] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:21:16] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:25:56] --- BACKEND STARTING ---
+[18:25:56] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:25:56] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:27:35] --- BACKEND STARTING ---
+[18:27:35] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[18:27:35] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:32:14] --- BACKEND STARTING ---
+[18:32:14] System DLL Check: All critical dependencies found.
+[18:32:14] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:33:56] --- BACKEND STARTING ---
+[18:33:56] System DLL Check: All critical dependencies found.
+[18:33:56] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:35:24] --- BACKEND STARTING ---
+[18:35:24] System DLL Check: All critical dependencies found.
+[18:35:24] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[18:36:01] --- BACKEND STARTING ---
+[18:36:01] System DLL Check: All critical dependencies found.
+[18:36:02] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[08:56:42] --- BACKEND STARTING ---
+[08:56:42] System DLL Check: All critical dependencies found.
+[08:56:42] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[09:00:48] --- BACKEND STARTING ---
+[09:00:48] System DLL Check: All critical dependencies found.
+[09:00:50] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[09:01:16] --- BACKEND STARTING ---
+[09:01:16] System DLL Check: All critical dependencies found.
+[09:01:16] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[09:06:35] --- BACKEND STARTING ---
+[09:06:35] System DLL Check: All critical dependencies found.
+[09:06:35] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[09:07:47] --- BACKEND STARTING ---
+[09:07:47] System DLL Check: All critical dependencies found.
+[09:07:47] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[09:43:36] --- BACKEND STARTING ---
+[09:43:36] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[09:44:38] --- BACKEND STARTING ---
+[09:44:38] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\cv2
+[09:44:39] CRITICAL IMPORT ERROR: DLL load failed while importing cv2: тぃ﹚家舱
+[10:28:40] --- BACKEND STARTING ---
+[10:28:40] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[10:28:44] Imports successful.
+[10:28:44] CottonSwabTracker __init__ called. External=True
+[10:28:44] Loaded TipA Colors.
+[10:28:44] MediaPipe Loaded.
+[10:28:44] External Mode: Camera initialization skipped.
+[10:29:40] DLL requested pick_color at 219,323
+[10:29:40] Clicked at (219,323). HSV: [98 89 23]
+[10:29:40] New Range TipA: Lower=[78 20 20], Upper=[118 255 255]
+[10:29:40] Colors saved to tracker_colors.json
+[10:29:53] DLL requested pick_color at 341,213
+[10:29:53] Clicked at (341,213). HSV: [ 58 144 143]
+[10:29:53] New Range TipA: Lower=[38 64 63], Upper=[ 78 255 255]
+[10:29:53] Colors saved to tracker_colors.json
+[10:30:09] Closing...
+[10:32:16] CottonSwabTracker __init__ called. External=True
+[10:32:16] Loaded TipA Colors.
+[10:32:16] MediaPipe Loaded.
+[10:32:16] External Mode: Camera initialization skipped.
+[10:32:32] Closing...
+[10:33:14] CottonSwabTracker __init__ called. External=True
+[10:33:14] Loaded TipA Colors.
+[10:33:14] MediaPipe Loaded.
+[10:33:14] External Mode: Camera initialization skipped.
+[10:33:23] Closing...
+[10:35:47] CottonSwabTracker __init__ called. External=True
+[10:35:47] Loaded TipA Colors.
+[10:35:47] MediaPipe Loaded.
+[10:35:47] External Mode: Camera initialization skipped.
+[10:36:03] DLL requested pick_color at 622,421
+[10:36:03] Clicked at (622,421). HSV: [79 68 30]
+[10:36:03] New Range TipA: Lower=[59 20 20], Upper=[ 99 255 255]
+[10:36:03] Colors saved to tracker_colors.json
+[10:36:11] Closing...
+[10:54:01] CottonSwabTracker __init__ called. External=True
+[10:54:01] Loaded TipA Colors.
+[10:54:01] MediaPipe Loaded.
+[10:54:01] External Mode: Camera initialization skipped.
+[10:54:54] --- BACKEND STARTING ---
+[10:54:54] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[10:54:55] Imports successful.
+[10:54:55] CottonSwabTracker __init__ called. External=True
+[10:54:55] Loaded TipA Colors.
+[10:54:55] MediaPipe Loaded.
+[10:54:55] External Mode: Camera initialization skipped.
+[10:59:51] Clicked at (490,133). HSV: [ 52 116 182]
+[10:59:51] New Range TipA: Lower=[ 32  36 102], Upper=[ 72 255 255]
+[10:59:51] Colors saved to tracker_colors.json
+[11:00:05] Closing...
+[11:00:10] CottonSwabTracker __init__ called. External=True
+[11:00:10] Loaded TipA Colors.
+[11:00:10] MediaPipe Loaded.
+[11:00:10] External Mode: Camera initialization skipped.
+[11:00:16] Closing...
+[14:52:56] CottonSwabTracker __init__ called. External=True
+[14:52:56] Loaded TipA Colors.
+[14:52:56] MediaPipe Loaded.
+[14:52:56] External Mode: Camera initialization skipped.
+[14:53:33] Closing...
+[14:57:17] CottonSwabTracker __init__ called. External=True
+[14:57:17] Loaded TipA Colors.
+[14:57:17] MediaPipe Loaded.
+[14:57:17] External Mode: Camera initialization skipped.
+[14:58:15] Closing...
+[15:05:54] CottonSwabTracker __init__ called. External=True
+[15:05:54] Loaded TipA Colors.
+[15:05:54] MediaPipe Loaded.
+[15:05:54] External Mode: Camera initialization skipped.
+[15:06:06] DLL requested pick_color at 325,356
+[15:06:06] Clicked at (325,356). HSV: [ 90 102  15]
+[15:06:06] New Range TipA: Lower=[70 22 20], Upper=[110 255 255]
+[15:06:06] Colors saved to tracker_colors.json
+[15:06:11] DLL requested pick_color at 341,180
+[15:06:11] Clicked at (341,180). HSV: [ 58 155 110]
+[15:06:11] New Range TipA: Lower=[38 75 30], Upper=[ 78 255 255]
+[15:06:11] Colors saved to tracker_colors.json
+[15:06:23] Closing...
+[15:10:02] CottonSwabTracker __init__ called. External=True
+[15:10:02] Loaded TipA Colors.
+[15:10:02] MediaPipe Loaded.
+[15:10:02] External Mode: Camera initialization skipped.
+[15:10:33] Closing...
+[15:49:52] CottonSwabTracker __init__ called. External=True
+[15:49:52] Loaded TipA Colors.
+[15:49:52] MediaPipe Loaded.
+[15:49:52] External Mode: Camera initialization skipped.
+[15:51:12] --- BACKEND STARTING ---
+[15:51:12] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[15:51:17] Imports successful.
+[15:51:17] CottonSwabTracker __init__ called. External=True
+[15:51:17] Loaded TipA Colors.
+[15:51:17] MediaPipe Loaded.
+[15:51:17] External Mode: Camera initialization skipped.
+[15:51:43] Closing...
+[15:53:34] CottonSwabTracker __init__ called. External=True
+[15:53:34] Loaded TipA Colors.
+[15:53:34] MediaPipe Loaded.
+[15:53:34] External Mode: Camera initialization skipped.
+[15:55:21] DLL requested pick_color at 3,467
+[15:55:21] Clicked at (3,467). HSV: [ 25  23 189]
+[15:55:21] New Range TipA: Lower=[  5  20 109], Upper=[ 45 255 255]
+[15:55:21] Colors saved to tracker_colors.json
+[15:55:41] Closing...
+[15:55:43] CottonSwabTracker __init__ called. External=True
+[15:55:43] Loaded TipA Colors.
+[15:55:43] MediaPipe Loaded.
+[15:55:43] External Mode: Camera initialization skipped.
+[15:57:23] Closing...
+[15:57:42] CottonSwabTracker __init__ called. External=True
+[15:57:42] Loaded TipA Colors.
+[15:57:42] MediaPipe Loaded.
+[15:57:42] External Mode: Camera initialization skipped.
+[15:58:41] Closing...
+[16:01:46] CottonSwabTracker __init__ called. External=True
+[16:01:46] Loaded TipA Colors.
+[16:01:46] MediaPipe Loaded.
+[16:01:46] External Mode: Camera initialization skipped.
+[16:02:23] Closing...
+[16:02:44] CottonSwabTracker __init__ called. External=True
+[16:02:44] Loaded TipA Colors.
+[16:02:44] MediaPipe Loaded.
+[16:02:44] External Mode: Camera initialization skipped.
+[16:04:49] Closing...
+[16:04:51] CottonSwabTracker __init__ called. External=True
+[16:04:51] Loaded TipA Colors.
+[16:04:51] MediaPipe Loaded.
+[16:04:51] External Mode: Camera initialization skipped.
+[16:06:34] Closing...
+[16:16:28] CottonSwabTracker __init__ called. External=True
+[16:16:28] Loaded TipA Colors.
+[16:16:28] MediaPipe Loaded.
+[16:16:28] External Mode: Camera initialization skipped.
+[16:19:22] Closing...
+[16:54:26] CottonSwabTracker __init__ called. External=True
+[16:54:26] Loaded TipA Colors.
+[16:54:26] MediaPipe Loaded.
+[16:54:26] External Mode: Camera initialization skipped.
+[16:58:01] Closing...
+[16:58:26] CottonSwabTracker __init__ called. External=True
+[16:58:26] Loaded TipA Colors.
+[16:58:26] MediaPipe Loaded.
+[16:58:26] External Mode: Camera initialization skipped.
+[17:00:11] Closing...
+[17:11:34] CottonSwabTracker __init__ called. External=True
+[17:11:34] Loaded TipA Colors.
+[17:11:34] MediaPipe Loaded.
+[17:11:34] External Mode: Camera initialization skipped.
+[17:12:30] Closing...
+[17:12:33] CottonSwabTracker __init__ called. External=True
+[17:12:33] Loaded TipA Colors.
+[17:12:33] MediaPipe Loaded.
+[17:12:33] External Mode: Camera initialization skipped.
+[17:14:28] Closing...
+[17:15:25] CottonSwabTracker __init__ called. External=True
+[17:15:25] Loaded TipA Colors.
+[17:15:25] MediaPipe Loaded.
+[17:15:25] External Mode: Camera initialization skipped.
+[17:15:28] Closing...
+[17:15:58] CottonSwabTracker __init__ called. External=True
+[17:15:58] Loaded TipA Colors.
+[17:15:58] MediaPipe Loaded.
+[17:15:58] External Mode: Camera initialization skipped.
+[17:19:59] Closing...
+[17:20:08] CottonSwabTracker __init__ called. External=True
+[17:20:08] Loaded TipA Colors.
+[17:20:08] MediaPipe Loaded.
+[17:20:08] External Mode: Camera initialization skipped.
+[17:22:03] Closing...
+[18:40:50] --- BACKEND STARTING ---
+[18:40:50] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[18:40:50] Imports successful.
+[18:40:50] CottonSwabTracker __init__ called. External=True
+[18:40:50] Loaded TipA Colors.
+[18:40:50] MediaPipe Loaded.
+[18:40:50] External Mode: Camera initialization skipped.
+[18:40:55] Closing...
+[18:41:25] CottonSwabTracker __init__ called. External=True
+[18:41:25] Loaded TipA Colors.
+[18:41:25] MediaPipe Loaded.
+[18:41:25] External Mode: Camera initialization skipped.
+[18:42:30] Closing...
+[09:42:11] --- BACKEND STARTING ---
+[09:42:11] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[09:42:17] Imports successful.
+[09:42:17] CottonSwabTracker __init__ called. External=True
+[09:42:17] Loaded TipA Colors.
+[09:42:17] MediaPipe Loaded.
+[09:42:17] External Mode: Camera initialization skipped.
+[09:42:30] Clicked at (403,153). HSV: [ 56 145 111]
+[09:42:30] New Range TipA: Lower=[36 65 31], Upper=[ 76 255 255]
+[09:42:30] Colors saved to tracker_colors.json
+[09:44:05] Closing...
+[09:44:05] CottonSwabTracker __init__ called. External=True
+[09:44:05] Loaded TipA Colors.
+[09:44:05] MediaPipe Loaded.
+[09:44:05] External Mode: Camera initialization skipped.
+[10:26:27] DLL requested pick_color at 368,250
+[10:26:27] Clicked at (368,250). HSV: [98 18 57]
+[10:26:27] New Range TipA: Lower=[78 20 20], Upper=[118 255 255]
+[10:26:27] Colors saved to tracker_colors.json
+[14:31:17] --- BACKEND STARTING ---
+[14:31:17] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[14:31:23] Imports successful.
+[14:31:23] CottonSwabTracker __init__ called. External=True
+[14:31:23] Loaded TipA Colors.
+[14:31:23] MediaPipe Loaded.
+[14:31:23] External Mode: Camera initialization skipped.
+[14:31:35] Clicked at (507,208). HSV: [ 19 191 198]
+[14:31:35] New Range TipA: Lower=[  0 111 118], Upper=[ 39 255 255]
+[14:31:35] Colors saved to tracker_colors.json
+[14:31:47] Closing...
+[14:32:15] CottonSwabTracker __init__ called. External=True
+[14:32:15] Loaded TipA Colors.
+[14:32:15] MediaPipe Loaded.
+[14:32:15] External Mode: Camera initialization skipped.
+[14:36:21] Clicked at (479,224). HSV: [ 57 146 141]
+[14:36:21] New Range TipA: Lower=[37 66 61], Upper=[ 77 255 255]
+[14:36:21] Colors saved to tracker_colors.json
+[14:37:55] Closing...
+[15:03:45] CottonSwabTracker __init__ called. External=True
+[15:03:45] Loaded TipA Colors.
+[15:03:45] MediaPipe Loaded.
+[15:03:45] External Mode: Camera initialization skipped.
+[15:04:00] Clicked at (496,332). HSV: [97 52 89]
+[15:04:00] New Range TipA: Lower=[77 20 20], Upper=[117 255 255]
+[15:04:00] Colors saved to tracker_colors.json
+[15:04:21] Clicked at (462,131). HSV: [ 55 145 135]
+[15:04:21] New Range TipA: Lower=[35 65 55], Upper=[ 75 255 255]
+[15:04:21] Colors saved to tracker_colors.json
+[15:08:34] Closing...
+[15:24:43] --- BACKEND STARTING ---
+[15:24:43] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[15:24:48] Imports successful.
+[15:24:48] CottonSwabTracker __init__ called. External=True
+[15:24:48] Loaded TipA Colors.
+[15:24:48] MediaPipe Loaded.
+[15:24:48] External Mode: Camera initialization skipped.
+[15:24:50] Clicked at (404,340). HSV: [ 19 213 164]
+[15:24:50] New Range TipA: Lower=[  0 133  84], Upper=[ 39 255 255]
+[15:24:50] Colors saved to tracker_colors.json
+[15:25:49] Closing...
+[15:26:09] CottonSwabTracker __init__ called. External=True
+[15:26:09] Loaded TipA Colors.
+[15:26:09] MediaPipe Loaded.
+[15:26:09] External Mode: Camera initialization skipped.
+[15:26:25] Closing...
+[15:26:51] CottonSwabTracker __init__ called. External=True
+[15:26:51] Loaded TipA Colors.
+[15:26:51] MediaPipe Loaded.
+[15:26:51] External Mode: Camera initialization skipped.
+[15:27:07] Closing...
+[15:27:15] CottonSwabTracker __init__ called. External=True
+[15:27:15] Loaded TipA Colors.
+[15:27:15] MediaPipe Loaded.
+[15:27:15] External Mode: Camera initialization skipped.
+[15:27:30] Closing...
+[15:27:34] CottonSwabTracker __init__ called. External=True
+[15:27:34] Loaded TipA Colors.
+[15:27:34] MediaPipe Loaded.
+[15:27:34] External Mode: Camera initialization skipped.
+[15:28:13] Closing...
+[15:28:17] CottonSwabTracker __init__ called. External=True
+[15:28:17] Loaded TipA Colors.
+[15:28:17] MediaPipe Loaded.
+[15:28:17] External Mode: Camera initialization skipped.
+[15:28:31] Closing...
+[15:31:44] CottonSwabTracker __init__ called. External=True
+[15:31:44] Loaded TipA Colors.
+[15:31:44] MediaPipe Loaded.
+[15:31:44] External Mode: Camera initialization skipped.
+[15:32:02] Closing...
+[15:32:18] CottonSwabTracker __init__ called. External=True
+[15:32:18] Loaded TipA Colors.
+[15:32:18] MediaPipe Loaded.
+[15:32:18] External Mode: Camera initialization skipped.
+[15:33:31] Closing...
+[15:34:09] CottonSwabTracker __init__ called. External=True
+[15:34:09] Loaded TipA Colors.
+[15:34:09] MediaPipe Loaded.
+[15:34:09] External Mode: Camera initialization skipped.
+[15:34:43] Closing...
+[15:35:12] CottonSwabTracker __init__ called. External=True
+[15:35:12] Loaded TipA Colors.
+[15:35:12] MediaPipe Loaded.
+[15:35:12] External Mode: Camera initialization skipped.
+[15:35:46] Closing...
+[15:35:50] CottonSwabTracker __init__ called. External=True
+[15:35:50] Loaded TipA Colors.
+[15:35:50] MediaPipe Loaded.
+[15:35:50] External Mode: Camera initialization skipped.
+[15:36:38] Closing...
+[15:40:17] --- BACKEND STARTING ---
+[15:40:17] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[15:40:17] Imports successful.
+[15:40:17] CottonSwabTracker __init__ called. External=True
+[15:40:17] Loaded TipA Colors.
+[15:40:17] MediaPipe Loaded.
+[15:40:17] External Mode: Camera initialization skipped.
+[15:41:07] Clicked at (406,344). HSV: [ 19 207 155]
+[15:41:07] New Range TipA: Lower=[  0 127  75], Upper=[ 39 255 255]
+[15:41:07] Colors saved to tracker_colors.json
+[15:44:36] Closing...
+[15:45:04] CottonSwabTracker __init__ called. External=True
+[15:45:04] Loaded TipA Colors.
+[15:45:04] MediaPipe Loaded.
+[15:45:04] External Mode: Camera initialization skipped.
+[15:45:28] Closing...
+[15:47:10] CottonSwabTracker __init__ called. External=True
+[15:47:10] Loaded TipA Colors.
+[15:47:10] MediaPipe Loaded.
+[15:47:10] External Mode: Camera initialization skipped.
+[15:48:02] Closing...
+[15:50:32] CottonSwabTracker __init__ called. External=True
+[15:50:32] Loaded TipA Colors.
+[15:50:32] MediaPipe Loaded.
+[15:50:32] External Mode: Camera initialization skipped.
+[15:51:18] Closing...
+[15:52:49] CottonSwabTracker __init__ called. External=True
+[15:52:49] Loaded TipA Colors.
+[15:52:49] MediaPipe Loaded.
+[15:52:49] External Mode: Camera initialization skipped.
+[15:53:22] Closing...
+[15:54:23] CottonSwabTracker __init__ called. External=True
+[15:54:23] Loaded TipA Colors.
+[15:54:23] MediaPipe Loaded.
+[15:54:23] External Mode: Camera initialization skipped.
+[15:54:46] Closing...
+[15:57:28] CottonSwabTracker __init__ called. External=True
+[15:57:28] Loaded TipA Colors.
+[15:57:28] MediaPipe Loaded.
+[15:57:28] External Mode: Camera initialization skipped.
+[15:57:47] Closing...
+[15:57:53] CottonSwabTracker __init__ called. External=True
+[15:57:53] Loaded TipA Colors.
+[15:57:53] MediaPipe Loaded.
+[15:57:53] External Mode: Camera initialization skipped.
+[15:58:04] Closing...
+[15:58:09] CottonSwabTracker __init__ called. External=True
+[15:58:09] Loaded TipA Colors.
+[15:58:09] MediaPipe Loaded.
+[15:58:09] External Mode: Camera initialization skipped.
+[15:59:07] Closing...
+[16:00:10] CottonSwabTracker __init__ called. External=True
+[16:00:10] Loaded TipA Colors.
+[16:00:10] MediaPipe Loaded.
+[16:00:10] External Mode: Camera initialization skipped.
+[16:00:52] Closing...
+[16:02:50] CottonSwabTracker __init__ called. External=True
+[16:02:50] Loaded TipA Colors.
+[16:02:50] MediaPipe Loaded.
+[16:02:50] External Mode: Camera initialization skipped.
+[16:03:36] Closing...
+[16:06:11] CottonSwabTracker __init__ called. External=True
+[16:06:11] Loaded TipA Colors.
+[16:06:11] MediaPipe Loaded.
+[16:06:11] External Mode: Camera initialization skipped.
+[16:06:51] Closing...
+[16:07:54] CottonSwabTracker __init__ called. External=True
+[16:07:54] Loaded TipA Colors.
+[16:07:54] MediaPipe Loaded.
+[16:07:54] External Mode: Camera initialization skipped.
+[16:08:08] Closing...
+[16:08:14] CottonSwabTracker __init__ called. External=True
+[16:08:14] Loaded TipA Colors.
+[16:08:14] MediaPipe Loaded.
+[16:08:14] External Mode: Camera initialization skipped.
+[16:08:21] Closing...
+[16:08:26] CottonSwabTracker __init__ called. External=True
+[16:08:26] Loaded TipA Colors.
+[16:08:26] MediaPipe Loaded.
+[16:08:26] External Mode: Camera initialization skipped.
+[16:08:49] --- BACKEND STARTING ---
+[16:08:49] Added DLL Directory: C:\Users\User\AppData\Local\Programs\Python\Python310\Lib\site-packages\cv2
+[16:08:50] Imports successful.
+[16:08:50] CottonSwabTracker __init__ called. External=True
+[16:08:50] Loaded TipA Colors.
+[16:08:50] MediaPipe Loaded.
+[16:08:50] External Mode: Camera initialization skipped.
+[16:09:23] Clicked at (178,366). HSV: [  0   0 167]
+[16:09:23] New Range TipA: Lower=[ 0 20 87], Upper=[ 20 255 255]
+[16:09:23] Colors saved to tracker_colors.json
+[16:09:25] Clicked at (105,327). HSV: [  0   0 162]
+[16:09:25] New Range TipA: Lower=[ 0 20 82], Upper=[ 20 255 255]
+[16:09:25] Colors saved to tracker_colors.json
+[16:09:26] Clicked at (351,211). HSV: [106 167  49]
+[16:09:26] New Range TipA: Lower=[86 87 20], Upper=[126 255 255]
+[16:09:26] Colors saved to tracker_colors.json
+[16:09:28] Clicked at (462,341). HSV: [ 18 223 135]
+[16:09:28] New Range TipA: Lower=[  0 143  55], Upper=[ 38 255 255]
+[16:09:28] Colors saved to tracker_colors.json
+[16:09:33] Clicked at (290,203). HSV: [105 170  33]
+[16:09:33] New Range TipA: Lower=[85 90 20], Upper=[125 255 255]
+[16:09:33] Colors saved to tracker_colors.json
+[16:09:40] Closing...
+[16:13:56] CottonSwabTracker __init__ called. External=True
+[16:13:56] Loaded TipA Colors.
+[16:13:56] MediaPipe Loaded.
+[16:13:56] External Mode: Camera initialization skipped.
+[16:14:17] Clicked at (428,312). HSV: [ 19 223 152]
+[16:14:17] New Range TipA: Lower=[  0 143  72], Upper=[ 39 255 255]
+[16:14:17] Colors saved to tracker_colors.json
+[16:14:28] Clicked at (399,182). HSV: [ 60 129 148]
+[16:14:28] New Range TipA: Lower=[40 49 68], Upper=[ 80 255 255]
+[16:14:28] Colors saved to tracker_colors.json
+[16:15:07] Closing...
+[16:15:11] CottonSwabTracker __init__ called. External=True
+[16:15:11] Loaded TipA Colors.
+[16:15:11] MediaPipe Loaded.
+[16:15:11] External Mode: Camera initialization skipped.
+[16:15:43] Closing...
+[16:18:32] CottonSwabTracker __init__ called. External=True
+[16:18:32] Loaded TipA Colors.
+[16:18:32] MediaPipe Loaded.
+[16:18:32] External Mode: Camera initialization skipped.
+[16:20:24] Closing...
+[16:23:04] CottonSwabTracker __init__ called. External=True
+[16:23:04] Loaded TipA Colors.
+[16:23:04] MediaPipe Loaded.
+[16:23:04] External Mode: Camera initialization skipped.
+[16:23:30] Closing...
+[16:23:45] CottonSwabTracker __init__ called. External=True
+[16:23:45] Loaded TipA Colors.
+[16:23:45] MediaPipe Loaded.
+[16:23:45] External Mode: Camera initialization skipped.
+[16:23:53] Closing...
+[16:33:14] CottonSwabTracker __init__ called. External=True
+[16:33:14] Loaded TipA Colors.
+[16:33:14] MediaPipe Loaded.
+[16:33:14] External Mode: Camera initialization skipped.
+[16:33:40] Closing...
+[16:35:17] CottonSwabTracker __init__ called. External=True
+[16:35:17] Loaded TipA Colors.
+[16:35:17] MediaPipe Loaded.
+[16:35:17] External Mode: Camera initialization skipped.
+[16:35:32] Closing...
+[16:38:46] CottonSwabTracker __init__ called. External=True
+[16:38:46] Loaded TipA Colors.
+[16:38:46] MediaPipe Loaded.
+[16:38:46] External Mode: Camera initialization skipped.
+[16:39:09] Closing...
+[16:39:15] CottonSwabTracker __init__ called. External=True
+[16:39:15] Loaded TipA Colors.
+[16:39:15] MediaPipe Loaded.
+[16:39:15] External Mode: Camera initialization skipped.
+[16:40:18] Closing...
+[16:40:22] CottonSwabTracker __init__ called. External=True
+[16:40:22] Loaded TipA Colors.
+[16:40:22] MediaPipe Loaded.
+[16:40:22] External Mode: Camera initialization skipped.
+[16:40:38] Closing...
+[16:43:56] CottonSwabTracker __init__ called. External=True
+[16:43:56] Loaded TipA Colors.
+[16:43:56] MediaPipe Loaded.
+[16:43:56] External Mode: Camera initialization skipped.
+[16:46:54] Closing...
+[16:47:10] CottonSwabTracker __init__ called. External=True
+[16:47:10] Loaded TipA Colors.
+[16:47:10] MediaPipe Loaded.
+[16:47:10] External Mode: Camera initialization skipped.
+[16:50:23] Closing...
+[16:50:29] CottonSwabTracker __init__ called. External=True
+[16:50:29] Loaded TipA Colors.
+[16:50:29] MediaPipe Loaded.
+[16:50:29] External Mode: Camera initialization skipped.
+[16:50:39] Clicked at (352,117). HSV: [120   3 175]
+[16:50:39] New Range TipA: Lower=[100  20  95], Upper=[140 255 255]
+[16:50:39] Colors saved to tracker_colors.json
+[16:50:52] Clicked at (536,194). HSV: [ 55 152 134]
+[16:50:52] New Range TipA: Lower=[35 72 54], Upper=[ 75 255 255]
+[16:50:52] Colors saved to tracker_colors.json
+[16:51:17] Closing...
+[16:53:01] CottonSwabTracker __init__ called. External=True
+[16:53:01] Loaded TipA Colors.
+[16:53:01] MediaPipe Loaded.
+[16:53:01] External Mode: Camera initialization skipped.
+[16:54:44] Closing...
+[16:54:48] CottonSwabTracker __init__ called. External=True
+[16:54:48] Loaded TipA Colors.
+[16:54:48] MediaPipe Loaded.
+[16:54:48] External Mode: Camera initialization skipped.
+[16:55:05] Closing...
+[16:55:52] --- BACKEND STARTING: HAND MASK REMOVED ---
+[16:55:52] Imports successful.
+[16:55:52] CottonSwabTracker __init__ called. External=True
+[17:19:46] CottonSwabTracker __init__ called. External=True
+[17:22:04] CottonSwabTracker __init__ called. External=True
+[17:25:04] CottonSwabTracker __init__ called. External=True
+[17:26:26] CottonSwabTracker __init__ called. External=True
+[17:32:11] CottonSwabTracker __init__ called. External=True
+[17:33:53] CottonSwabTracker __init__ called. External=True
+[17:49:52] --- BACKEND STARTING: HAND MASK REMOVED ---
+[17:49:52] Imports successful.
+[17:49:52] CottonSwabTracker __init__ called. External=True
+[17:57:42] CottonSwabTracker __init__ called. External=True
+[17:59:25] CottonSwabTracker __init__ called. External=True
+[18:07:49] CottonSwabTracker __init__ called. External=True
+[18:09:07] CottonSwabTracker __init__ called. External=True
+[09:21:56] CottonSwabTracker __init__ called. External=True
+[09:24:03] CottonSwabTracker __init__ called. External=True
+[09:27:43] CottonSwabTracker __init__ called. External=True
+[09:29:01] CottonSwabTracker __init__ called. External=True
+[09:37:49] CottonSwabTracker __init__ called. External=True
+[09:38:55] CottonSwabTracker __init__ called. External=True
+[10:05:41] CottonSwabTracker __init__ called. External=True
+[10:06:37] CottonSwabTracker __init__ called. External=True
+[10:09:58] CottonSwabTracker __init__ called. External=True
+[10:11:08] CottonSwabTracker __init__ called. External=True
+[10:13:28] CottonSwabTracker __init__ called. External=True
+[10:15:42] CottonSwabTracker __init__ called. External=True
+[10:26:34] CottonSwabTracker __init__ called. External=True
+[11:03:22] CottonSwabTracker __init__ called. External=True
+[11:10:03] CottonSwabTracker __init__ called. External=True
+[11:12:27] CottonSwabTracker __init__ called. External=True
+[11:12:58] CottonSwabTracker __init__ called. External=True
+[14:07:33] CottonSwabTracker __init__ called. External=True
+[14:10:25] CottonSwabTracker __init__ called. External=True
+[14:12:43] CottonSwabTracker __init__ called. External=True
+[14:13:48] CottonSwabTracker __init__ called. External=True
+[14:14:37] CottonSwabTracker __init__ called. External=True
+[14:15:05] CottonSwabTracker __init__ called. External=True
+[14:16:44] CottonSwabTracker __init__ called. External=True
+[14:20:30] CottonSwabTracker __init__ called. External=True
+[14:25:04] CottonSwabTracker __init__ called. External=True
+[14:29:39] CottonSwabTracker __init__ called. External=True
+[14:33:38] CottonSwabTracker __init__ called. External=True
+[14:52:38] CottonSwabTracker __init__ called. External=True
+[14:57:41] CottonSwabTracker __init__ called. External=True
+[15:35:33] CottonSwabTracker __init__ called. External=True
+[15:36:30] CottonSwabTracker __init__ called. External=True
+[15:38:49] CottonSwabTracker __init__ called. External=True
+[15:43:28] CottonSwabTracker __init__ called. External=True
+[15:51:25] CottonSwabTracker __init__ called. External=True
+[16:56:49] --- BACKEND STARTING: HAND MASK REMOVED ---
+[16:56:49] Imports successful.
+[16:56:49] CottonSwabTracker __init__ called. External=True
+[16:59:28] CottonSwabTracker __init__ called. External=True
+[17:01:24] CottonSwabTracker __init__ called. External=True
+[17:02:41] CottonSwabTracker __init__ called. External=True
+[17:04:43] CottonSwabTracker __init__ called. External=True
+[17:25:58] CottonSwabTracker __init__ called. External=True
+[17:59:23] --- BACKEND STARTING: HAND MASK REMOVED ---
+[17:59:23] Imports successful.
+[17:59:23] CottonSwabTracker __init__ called. External=True
+[18:01:33] CottonSwabTracker __init__ called. External=True
+[18:04:25] CottonSwabTracker __init__ called. External=True
+[18:15:29] CottonSwabTracker __init__ called. External=True
+[18:16:25] CottonSwabTracker __init__ called. External=True
+[18:24:34] CottonSwabTracker __init__ called. External=True
+[09:16:14] CottonSwabTracker __init__ called. External=True
+[09:45:12] CottonSwabTracker __init__ called. External=True
+[09:48:17] --- BACKEND STARTING: HAND MASK REMOVED ---
+[09:48:17] Imports successful.
+[09:48:17] CottonSwabTracker __init__ called. External=True
+[11:05:14] --- BACKEND STARTING: HAND MASK REMOVED ---
+[11:05:14] Imports successful.
+[11:05:14] CottonSwabTracker __init__ called. External=True
+[11:07:26] CottonSwabTracker __init__ called. External=True
+[11:34:15] CottonSwabTracker __init__ called. External=True
+[11:37:14] CottonSwabTracker __init__ called. External=True
+[11:45:07] CottonSwabTracker __init__ called. External=True
+[11:47:10] CottonSwabTracker __init__ called. External=True
+[11:47:40] CottonSwabTracker __init__ called. External=True
+[11:50:33] CottonSwabTracker __init__ called. External=True
+[11:58:52] CottonSwabTracker __init__ called. External=True
+[12:06:39] CottonSwabTracker __init__ called. External=True
+[13:57:14] CottonSwabTracker __init__ called. External=True
+[13:58:00] CottonSwabTracker __init__ called. External=True
+[14:09:06] CottonSwabTracker __init__ called. External=True
+[14:17:01] CottonSwabTracker __init__ called. External=True
+[14:33:46] CottonSwabTracker __init__ called. External=True
+[14:40:18] CottonSwabTracker __init__ called. External=True
+[15:37:20] CottonSwabTracker __init__ called. External=True
+[15:43:08] CottonSwabTracker __init__ called. External=True
+[15:48:39] CottonSwabTracker __init__ called. External=True
+[16:18:51] CottonSwabTracker __init__ called. External=True
+[16:20:09] CottonSwabTracker __init__ called. External=True
+[16:20:58] CottonSwabTracker __init__ called. External=True
+[16:21:45] CottonSwabTracker __init__ called. External=True
+[09:00:09] CottonSwabTracker __init__ called. External=True
+[09:08:05] CottonSwabTracker __init__ called. External=True
+[09:09:40] --- BACKEND STARTING: HAND MASK REMOVED ---
+[09:09:40] Imports successful.
+[09:09:40] CottonSwabTracker __init__ called. External=True
+[09:11:43] Frame Process Error: Unknown C++ exception from OpenCV code
+[09:15:00] --- BACKEND STARTING: HAND MASK REMOVED ---
+[09:15:00] Imports successful.
+[09:15:00] CottonSwabTracker __init__ called. External=True
+[09:15:13] Frame Process Error: Unknown C++ exception from OpenCV code
+[09:35:19] --- BACKEND STARTING: HAND MASK REMOVED ---
+[09:35:19] Imports successful.
+[09:35:19] CottonSwabTracker __init__ called. External=True
+[09:35:57] CottonSwabTracker __init__ called. External=True
+[09:36:58] Frame Process Error: Unknown C++ exception from OpenCV code
+[10:22:46] --- BACKEND STARTING: HAND MASK REMOVED ---
+[10:22:46] Imports successful.
+[10:22:46] CottonSwabTracker __init__ called. External=True
+[10:26:13] CottonSwabTracker __init__ called. External=True
+[10:26:45] CottonSwabTracker __init__ called. External=True
+[10:46:09] CottonSwabTracker __init__ called. External=True
+[10:56:05] CottonSwabTracker __init__ called. External=True
+[10:57:25] --- BACKEND STARTING: HAND MASK REMOVED ---
+[10:57:25] Imports successful.
+[10:57:25] CottonSwabTracker __init__ called. External=True
+[11:05:21] CottonSwabTracker __init__ called. External=True
+[11:07:03] --- BACKEND STARTING: HAND MASK REMOVED ---
+[11:07:03] Imports successful.
+[11:07:03] CottonSwabTracker __init__ called. External=True
+[11:08:14] CottonSwabTracker __init__ called. External=True
+[11:16:27] --- BACKEND STARTING: HAND MASK REMOVED ---
+[11:16:27] Imports successful.
+[11:16:27] CottonSwabTracker __init__ called. External=True
+[11:17:04] CottonSwabTracker __init__ called. External=True
+[11:26:17] --- BACKEND STARTING: HAND MASK REMOVED ---
+[11:26:17] Imports successful.
+[11:26:17] CottonSwabTracker __init__ called. External=True
+[11:27:10] CottonSwabTracker __init__ called. External=True
+[11:30:11] CottonSwabTracker __init__ called. External=True
+[11:31:19] --- BACKEND STARTING: HAND MASK REMOVED ---
+[11:31:19] Imports successful.
+[11:31:19] CottonSwabTracker __init__ called. External=True
+[11:34:02] CottonSwabTracker __init__ called. External=True
+[12:04:22] --- BACKEND STARTING: HAND MASK REMOVED ---
+[12:04:22] Imports successful.
+[12:04:22] CottonSwabTracker __init__ called. External=True
+[14:00:43] CottonSwabTracker __init__ called. External=True
+[14:02:59] CottonSwabTracker __init__ called. External=True
+[14:22:00] --- BACKEND STARTING: HAND MASK REMOVED ---
+[14:22:00] Imports successful.
+[14:22:00] CottonSwabTracker __init__ called. External=True
+[14:22:27] CottonSwabTracker __init__ called. External=True
+[14:23:05] CottonSwabTracker __init__ called. External=True
+[14:24:16] CottonSwabTracker __init__ called. External=True
+[14:36:34] CottonSwabTracker __init__ called. External=True
+[14:42:40] CottonSwabTracker __init__ called. External=True
+[15:28:51] CottonSwabTracker __init__ called. External=True
+[15:42:59] CottonSwabTracker __init__ called. External=True
+[15:44:03] --- BACKEND STARTING: HAND MASK REMOVED ---
+[15:44:03] Imports successful.
+[15:44:03] CottonSwabTracker __init__ called. External=True
+[16:27:11] CottonSwabTracker __init__ called. External=True
+[16:45:53] CottonSwabTracker __init__ called. External=True
+[16:46:29] --- BACKEND STARTING: HAND MASK REMOVED ---
+[16:46:29] Imports successful.
+[16:46:29] CottonSwabTracker __init__ called. External=True
+[18:10:24] CottonSwabTracker __init__ called. External=True
+[18:11:08] CottonSwabTracker __init__ called. External=True
+[14:54:54] --- BACKEND STARTING: HAND MASK REMOVED ---
+[14:54:54] Imports successful.
+[14:54:54] CottonSwabTracker __init__ called. External=True
+[18:00:16] --- BACKEND STARTING: HAND MASK REMOVED ---
+[18:00:16] Imports successful.
+[18:00:16] CottonSwabTracker __init__ called. External=True
+[18:01:35] CottonSwabTracker __init__ called. External=True
+[18:01:53] CottonSwabTracker __init__ called. External=True

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\InjCode\\New3DLocatorDLLTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|c:\\injcode\\new3dlocatordlltest\\assets\\scripts\\handcalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\handcalibrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|c:\\injcode\\new3dlocatordlltest\\assets\\scripts\\handpiececonnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\handpiececonnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\realsense3DTester\\Assets\\scripts\\RealsenseManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|c:\\injcode\\new3dlocatordlltest\\assets\\scripts\\sceneswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sceneswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|c:\\injcode\\new3dlocatordlltest\\assets\\scripts\\orionwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBAE0F2-2835-D4E8-AC99-C1A2EC99F9FF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\orionwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HandCalibrator.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\HandCalibrator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HandCalibrator.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\HandCalibrator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HandCalibrator.cs",
+              "ViewState": "AgIAAHQCAAAAAAAAAAAgwIMCAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T10:41:15.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RealsenseManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\realsense3DTester\\Assets\\scripts\\RealsenseManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\User\\realsense3DTester\\Assets\\scripts\\RealsenseManager.cs",
+              "ToolTip": "C:\\Users\\User\\realsense3DTester\\Assets\\scripts\\RealsenseManager.cs",
+              "RelativeToolTip": "..\\..\\Users\\User\\realsense3DTester\\Assets\\scripts\\RealsenseManager.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T10:27:34.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SceneSwitcher.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\SceneSwitcher.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SceneSwitcher.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\SceneSwitcher.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SceneSwitcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T08:28:47.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HandPieceConnector.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\HandPieceConnector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HandPieceConnector.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\HandPieceConnector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HandPieceConnector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T08:28:21.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrionWrapper.cs",
+              "DocumentMoniker": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\OrionWrapper.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\OrionWrapper.cs",
+              "ToolTip": "C:\\InjCode\\New3DLocatorDLLTest\\Assets\\Scripts\\OrionWrapper.cs",
+              "RelativeToolTip": "Assets\\Scripts\\OrionWrapper.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAewEEBAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:14:57.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
